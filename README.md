@@ -66,6 +66,7 @@ For DMZs and branch offices with no inbound firewall ports, ship HMAC-SHA256 sig
 - **Fail-closed web console:** `expirydeck serve` binds to `127.0.0.1` by default, refuses non-loopback binds without `EXPIRYDECK_AUTH_TOKEN` (constant-time verification), and sets strict CSP, `X-Frame-Options: DENY`, `X-Content-Type-Options: nosniff`, and `Cache-Control: no-store` headers.
 - **Verifiable builds (NIST SSDF aligned):** Compiled with `--locked` under CodeQL (Rust + JS), RustSec/OSV, `cargo-deny`, and Gitleaks CI gates. Every release ships `SHA256SUMS.txt`, CycloneDX 1.5 SBOMs, and in-toto SLSA v1.0 build provenance.
 - **Code signing:** Preview builds are unsigned; GA `v1.0` releases will be Authenticode-signed via Microsoft Azure Artifact Signing.
+- **Preview evaluation:** `v0.4.1-preview` ships fully unlocked so teams can evaluate the full workflow locally before GA `v1.0` Ed25519 license gating activates (one-shot CLI discovery remains free forever).
 
 ## Links
 - Website, live sample Audit PDF & Founding Team ($199/yr locked): [https://expirydeck.com](https://expirydeck.com)
