@@ -2,7 +2,7 @@
 
 Official binary releases, SHA-256 checksums, CycloneDX 1.5 SBOMs, and in-toto SLSA v1.0 build provenance for **[ExpiryDeck](https://expirydeck.com)** — a local-first, single-binary Rust certificate, PKI, and secret expiration radar for in-house Windows and hybrid IT teams.
 
-## Latest Release: `v0.4.0-preview` (Windows x64 & Linux x64)
+## Latest Release: `v0.4.1-preview` (Windows x64 & Linux x64)
 
 Download from the **[Releases](https://github.com/bigkpwns/expirydeck-releases/releases/latest)** page (`~7.3 MB` self-contained single binary, zero runtime dependencies):
 
